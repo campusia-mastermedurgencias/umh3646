@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "umh3646: laboratorios interactivos de Actuación psicológica en medicina de emergencias"
-version: "1.0.0"
+version: "1.0.1"
 license: MIT
 url: "https://campusia-mastermedurgencias.github.io/umh3646/"
 repository-code: "https://github.com/campusia-mastermedurgencias/umh3646"
@@ -14,6 +14,7 @@ authors:
   - family-names: "Fernández Sánchez"
     given-names: "Francisco Javier"
     affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0001-7013-2189"
   - family-names: "Bernabeu Juan"
     given-names: "Purificación"
     affiliation: "Universidad Miguel Hernández de Elche"

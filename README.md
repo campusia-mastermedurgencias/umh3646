@@ -49,7 +49,7 @@ python3 tests/smoke_test.py      # necesita Playwright; axe-core opcional
 ## Autoría
 
 - Fernando Borrás Rocher ([0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573)), Universidad Miguel Hernández de Elche
-- Francisco Javier Fernández Sánchez (ORCID pendiente), Universidad Miguel Hernández de Elche
+- Francisco Javier Fernández Sánchez ([0000-0001-7013-2189](https://orcid.org/0000-0001-7013-2189)), Universidad Miguel Hernández de Elche
 - Purificación Bernabeu Juan ([0000-0002-1031-2177](https://orcid.org/0000-0002-1031-2177)), Universidad Miguel Hernández de Elche (profesorado externo)
 - Jesús Rodríguez Marín ([0000-0002-9892-8039](https://orcid.org/0000-0002-9892-8039)), Universidad Miguel Hernández de Elche (profesorado externo)
 
