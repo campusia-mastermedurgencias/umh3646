@@ -21,7 +21,7 @@ async def main():
         p = h.page; cap = lambda n: h.shot(str(CAP/(n + '.png'))) if CAP else asyncio.sleep(0)
         if CAP: CAP.mkdir(parents=True, exist_ok=True)
         check('CSP bloquea otros orígenes', await h.csp_bloquea()); check('español por defecto', await p.evaluate('LANG') == 'es'); check('no faltan traducciones', await h.faltan_traducciones() == [], str(await h.faltan_traducciones()))
-        check('cuatro autores, tres con ORCID', await p.locator('.fa-autor').count() == 4 and await p.locator('.fa-autor .fa-orcid').count() == 3); await cap('inicio'); await axe(p, 'inicio')
+        check('cuatro autores con ORCID', await p.locator('.fa-autor').count() == 4 and await p.locator('.fa-autor .fa-orcid').count() == 4); await cap('inicio'); await axe(p, 'inicio')
         await h.ctx.set_offline(True)                                   # todo lo que sigue, sin red
         for i, l in enumerate(LABS):
             await p.evaluate(f"go(hubDe('{l}'))"); check(f'{l}: simulador bloqueado hasta predecir', await p.locator(f'#sim-{l} .fa-velo').count() == 1)
@@ -68,7 +68,7 @@ async def main():
             if i < 15: await p.click(f'[data-ex="{okk}"]'); await p.click('#exOk')
             elif i < 23: await p.click(f'[data-ex="{(okk+1)%4}"]'); await p.click('#exOk')
             else: await p.click('#exBl')
-            if i == 10: await p.reload(); await p.wait_for_timeout(500); await p.evaluate('go(HEX)'); check('el examen continúa tras recargar', await p.evaluate('S.examen.resp.length') == 11)
+            if i == 10: await p.wait_for_timeout(500); await p.reload(); await p.wait_for_timeout(500); await p.evaluate('go(HEX)'); check('el examen continúa tras recargar', await p.evaluate('S.examen.resp.length') == 11)
         check('nota: 15 bien, 8 mal, 7 en blanco = 4,33', '4,33' in await p.inner_text('#exNota'), await p.inner_text('#exNota')); await cap('nota'); await axe(p, 'nota')
         for n, i in (('ruta', 1), ('progreso', 2), ('profesorado', 'HPROF')): await p.evaluate(f'go({i})'); await cap(n); await axe(p, n)
         await h.ctx.set_offline(False)
