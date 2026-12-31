@@ -1,0 +1,63 @@
+{
+  "slug": "umh3646",
+  "name": "umh3646",
+  "tagline": "Actuación psicológica en medicina de emergencias (UMH 3646)",
+  "description": "Seis laboratorios interactivos y un simulacro de examen: malas noticias, avisos a la población, reacciones al trauma, primeros auxilios psicológicos, conducta suicida y estrés del equipo. Máster en Medicina de Urgencias-Emergencias de la UMH.",
+  "eyebrow": "UMH 3646 · Máster Universitario en Medicina de Urgencias-Emergencias",
+  "h1": "Acompañar *en el peor momento*",
+  "lede": "Seis laboratorios y un simulacro de examen.",
+  "logo_icon": "hand",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh3646 · Psychological intervention in emergency medicine"
+    },
+    "pt": {
+      "title": "umh3646 · Intervenção psicológica em medicina de emergência"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Francisco Javier Fernández Sánchez",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Purificación Bernabeu Juan",
+      "orcid": "0000-0002-1031-2177",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    },
+    {
+      "name": "Jesús Rodríguez Marín",
+      "orcid": "0000-0002-9892-8039",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    }
+  ]
+}
